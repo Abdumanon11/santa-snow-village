@@ -1,0 +1,25 @@
+.overlay{position:absolute;inset:0;display:flex;align-items:safe center;justify-content:center;pointer-events:auto;overflow:auto;padding:20px;z-index:4}
+.overlay.dim{background:rgba(6,10,32,.62);backdrop-filter:blur(7px)}
+.overlay.menu{justify-content:flex-start;padding-left:clamp(20px,7vw,110px);background:linear-gradient(90deg,rgba(6,10,34,.88),rgba(6,10,34,.45) 45%,transparent 70%)}
+.overlay.end{background:radial-gradient(circle,rgba(6,10,32,.35),rgba(6,10,32,.7))}
+.menu-box{display:flex;flex-direction:column;gap:12px;width:min(430px,100%)}
+.menu-box h1{font-size:clamp(34px,5.4vw,58px);line-height:1.08;background:linear-gradient(180deg,#fff 30%,#ffd98a);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 4px 18px rgba(255,170,60,.35))}
+.menu-box p{opacity:.85;margin-bottom:8px;font-size:17px}
+.menu-box .btn{width:280px;max-width:100%}
+.kicker{font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:#7dffcf;font-weight:800}
+.btn{font:800 17px Nunito,sans-serif;color:#fff;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.22);border-radius:14px;padding:13px 22px;cursor:pointer;transition:transform .15s,background .15s;pointer-events:auto}
+.btn:hover{background:rgba(255,255,255,.2);transform:translateY(-2px)}
+.btn:focus-visible,.seg button:focus-visible{outline:3px solid #ffd23f;outline-offset:2px}
+.btn.primary{background:linear-gradient(180deg,#f0464f,#b71f33);border-color:#ff8a8f;box-shadow:0 8px 24px rgba(215,40,60,.45)}
+.panel{background:linear-gradient(180deg,rgba(30,42,94,.95),rgba(16,22,58,.96));border:1px solid rgba(180,200,255,.25);border-radius:22px;padding:26px;box-shadow:0 24px 70px rgba(0,0,0,.5);display:flex;flex-direction:column;gap:12px;width:min(460px,100%);pointer-events:auto;animation:pop .28s ease-out}
+.panel h2{font-size:28px;text-align:center}
+.panel p{line-height:1.5}
+.settings{width:min(540px,100%)}
+.row{display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap}
+dl{display:flex;flex-direction:column;gap:6px}
+dt{color:#ffd98a;font-weight:800}
+.hint{font-size:13px;opacity:.7}
+.seg{display:flex;background:rgba(0,0,0,.3);border-radius:11px;padding:3px}
+.seg button{font:600 14px Nunito,sans-serif;color:#cdd6ff;background:none;border:0;border-radius:9px;padding:7px 10px;cursor:pointer}
+.seg button.on{background:#ffd23f;color:#3a1d10;font-weight:800}
+input[type=range]{width:240px;max-width:100%;accent-color:#ffd23f}
