@@ -2,6 +2,10 @@
 
 3D-игра на React + Vite + Three.js (React Three Fiber).
 
+## 🚀 Live Demo
+
+👉 [Играть в браузере](https://abdumanon11.github.io/santa-snow-village/play.html)
+
 ## Запуск
 Нужен Node.js 20.19+ или 22.12+.
 
